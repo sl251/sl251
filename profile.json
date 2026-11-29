@@ -45,19 +45,11 @@
     }
   ],
   "telemetry_30d": {
-    "window_start": "2026-10-28",
-    "window_end": "2026-11-26",
-    "total_commits": 203,
+    "window_start": "2026-10-30",
+    "window_end": "2026-11-28",
+    "total_commits": 221,
     "peak_per_day": 26,
     "daily_counts": [
-      {
-        "date": "2026-10-28",
-        "commits": 0
-      },
-      {
-        "date": "2026-10-29",
-        "commits": 0
-      },
       {
         "date": "2026-10-30",
         "commits": 0
@@ -169,16 +161,24 @@
       {
         "date": "2026-11-26",
         "commits": 20
+      },
+      {
+        "date": "2026-11-27",
+        "commits": 3
+      },
+      {
+        "date": "2026-11-28",
+        "commits": 15
       }
     ]
   },
   "recent_activity": [
     {
-      "date": "2026-11-26",
+      "date": "2026-11-28",
       "repo": "astrbot_plugin_antigravity_acp",
       "kind": "release",
-      "summary": "发布 v0.8.6",
-      "url": "https://github.com/sl251/astrbot_plugin_antigravity_acp/releases/tag/v0.8.6"
+      "summary": "发布 v0.9.1",
+      "url": "https://github.com/sl251/astrbot_plugin_antigravity_acp/releases/tag/v0.9.1"
     },
     {
       "date": "2026-11-25",
