@@ -44,7 +44,7 @@
 ## Recent Activity
 
 <!-- ACTIVITY:START -->
-- `2026-12-08` · **[astrbot_plugin_antigravity_acp](https://github.com/sl251/astrbot_plugin_antigravity_acp)** — 发布 [`v0.12.1`](https://github.com/sl251/astrbot_plugin_antigravity_acp/releases/tag/v0.12.1)
+- `2026-12-09` · **[astrbot_plugin_antigravity_acp](https://github.com/sl251/astrbot_plugin_antigravity_acp)** — 发布 [`v0.14.0`](https://github.com/sl251/astrbot_plugin_antigravity_acp/releases/tag/v0.14.0)
 - `2026-12-04` · **[astrbot_plugin_e2b_sandbox](https://github.com/sl251/astrbot_plugin_e2b_sandbox)** — 发布 [`v1.8.1`](https://github.com/sl251/astrbot_plugin_e2b_sandbox/releases/tag/v1.8.1)
 - `2026-11-21` · **[HDSI-Android](https://github.com/sl251/HDSI-Android)** — 发布 [`v0.1.0-preview.9.7.6`](https://github.com/sl251/HDSI-Android/releases/tag/v0.1.0-preview.9.7.6)
 - `2026-11-19` · **[nailong](https://github.com/sl251/nailong)** — chore: add MIT LICENSE
