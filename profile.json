@@ -47,7 +47,7 @@
   "telemetry_30d": {
     "window_start": "2026-11-14",
     "window_end": "2026-12-13",
-    "total_commits": 303,
+    "total_commits": 305,
     "peak_per_day": 29,
     "daily_counts": [
       {
@@ -168,7 +168,7 @@
       },
       {
         "date": "2026-12-13",
-        "commits": 3
+        "commits": 5
       }
     ]
   },
@@ -177,8 +177,8 @@
       "date": "2026-12-13",
       "repo": "astrbot_plugin_antigravity_acp",
       "kind": "release",
-      "summary": "发布 v0.15.1",
-      "url": "https://github.com/sl251/astrbot_plugin_antigravity_acp/releases/tag/v0.15.1"
+      "summary": "发布 v0.15.2",
+      "url": "https://github.com/sl251/astrbot_plugin_antigravity_acp/releases/tag/v0.15.2"
     },
     {
       "date": "2026-12-11",
